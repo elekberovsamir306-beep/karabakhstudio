@@ -1,0 +1,41 @@
+{
+  "name": "MediaItem",
+  "type": "object",
+  "properties": {
+    "title": {
+      "type": "string"
+    },
+    "description": {
+      "type": "string"
+    },
+    "media_type": {
+      "type": "string",
+      "enum": [
+        "image",
+        "video",
+        "wallpaper",
+        "trailer"
+      ],
+      "default": "image"
+    },
+    "url": {
+      "type": "string"
+    },
+    "thumbnail": {
+      "type": "string"
+    },
+    "category": {
+      "type": "string",
+      "default": "General"
+    },
+    "download_count": {
+      "type": "number",
+      "default": 0
+    }
+  },
+  "required": [
+    "title",
+    "media_type",
+    "url"
+  ]
+}

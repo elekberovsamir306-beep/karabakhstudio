@@ -1,0 +1,17 @@
+{
+  "name": "User",
+  "type": "object",
+  "properties": {
+    "role": {
+      "type": "string",
+      "enum": [
+        "founder",
+        "admin",
+        "developer",
+        "moderator",
+        "user"
+      ],
+      "default": "user"
+    }
+  }
+}

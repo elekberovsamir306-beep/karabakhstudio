@@ -1,0 +1,45 @@
+{
+  "name": "Comment",
+  "type": "object",
+  "properties": {
+    "content": {
+      "type": "string"
+    },
+    "target_type": {
+      "type": "string",
+      "enum": [
+        "blog",
+        "news"
+      ],
+      "default": "blog"
+    },
+    "target_id": {
+      "type": "string"
+    },
+    "author_name": {
+      "type": "string"
+    },
+    "parent_id": {
+      "type": "string"
+    },
+    "status": {
+      "type": "string",
+      "enum": [
+        "pending",
+        "approved",
+        "flagged"
+      ],
+      "default": "approved"
+    },
+    "likes": {
+      "type": "number",
+      "default": 0
+    }
+  },
+  "required": [
+    "content",
+    "target_type",
+    "target_id",
+    "author_name"
+  ]
+}
